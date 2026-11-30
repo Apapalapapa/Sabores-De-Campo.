@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conocé el menú de Sabores del Campo. Comidas caseras para disfrutar.">
+  <title>Sabores del Campo | Restaurante</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio" aria-label="Sabores del Campo, inicio">
+      <span class="logo" aria-hidden="true">♨</span>
+      <span><strong>Sabores del Campo</strong><small>RESTAURANTE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="navegacion" id="navegacion">
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="portada-texto">
+        <p class="sobretitulo">COMIDA CASERA · BUEN SABOR</p>
+        <h1>¡Bienvenidos a <span>Sabores del Campo</span>!</h1>
+        <p>Disfrutá de platos ricos, preparados con dedicación y con ese sabor de siempre.</p>
+        <a class="boton" href="#menu">Ver menú <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="portada-imagen" role="img" aria-label="Pizza recién preparada">🍕</div>
+    </section>
+
+    <section class="seccion nosotros" id="nosotros">
+      <div>
+        <p class="sobretitulo">UN LUGAR PARA COMPARTIR</p>
+        <h2>Nuestro restaurante</h2>
+        <p>En Sabores del Campo ofrecemos comidas caseras para disfrutar en familia y con amigos. Elegí tu plato favorito y conocé todas nuestras opciones.</p>
+      </div>
+      <div class="detalle-casero" aria-hidden="true">🥘</div>
+    </section>
+
+    <section class="seccion menu" id="menu">
+      <div class="titulo-seccion">
+        <p class="sobretitulo">ELEGÍ ALGO RICO</p>
+        <h2>Nuestro menú</h2>
+        <p>Buscá tu comida favorita o explorá las categorías.</p>
+      </div>
+
+      <label class="buscador">
+        <span aria-hidden="true">⌕</span>
+        <input id="busqueda" type="search" placeholder="Buscar plato..." autocomplete="off">
+      </label>
+
+      <div class="categorias" id="categorias" aria-label="Filtrar por categoría">
+        <button class="categoria activa" data-categoria="Todos">Todos</button>
+        <button class="categoria" data-categoria="Pizzas">Pizzas</button>
+        <button class="categoria" data-categoria="Pastas">Pastas</button>
+        <button class="categoria" data-categoria="Hamburguesas">Hamburguesas</button>
+        <button class="categoria" data-categoria="Bebidas">Bebidas</button>
+        <button class="categoria" data-categoria="Postres">Postres</button>
+      </div>
+
+      <p class="resultado" id="contador" aria-live="polite"></p>
+      <div class="productos" id="productos">
+        <!-- JavaScript carga aquí los platos del menú. -->
+      </div>
+      <p class="sin-resultados" id="sinResultados" hidden>No encontramos platos con esa búsqueda. Probá con otro nombre.</p>
+    </section>
+
+    <section class="franja">
+      <span aria-hidden="true">🍽️</span>
+      <p>Comida casera, buen sabor y el mejor ambiente.</p>
+      <span aria-hidden="true">❤️</span>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div>
+      <h2>Sabores del Campo</h2>
+      <p>¡Te esperamos!</p>
+    </div>
+    <div class="datos-contacto">
+      <p>📍 Dirección: completar con la dirección del restaurante</p>
+      <p>☎ Teléfono: completar con un número de contacto</p>
+    </div>
+    <small>© 2026 Sabores del Campo · Menú digital</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

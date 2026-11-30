@@ -1,0 +1,17 @@
+SABORES DEL CAMPO - MENÚ DIGITAL
+
+Archivos:
+- index.html: estructura de la página.
+- estilos.css: colores, diseño y adaptación a celulares.
+- script.js: buscador, filtros y menú móvil.
+
+Cómo abrir:
+1. Descomprimí la carpeta.
+2. Abrí index.html con Chrome o cualquier navegador.
+3. Para modificar el contenido, abrí los archivos con un editor de texto o Visual Studio Code.
+
+IMPORTANTE:
+- Los platos y precios son ejemplos ficticios.
+- Podés cambiar los nombres, descripciones y precios en script.js.
+- Completá la dirección y el teléfono en index.html.
+- La página usa emojis como ilustraciones, así funciona sin descargar imágenes.
